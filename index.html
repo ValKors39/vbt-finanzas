@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VBT Finanzas — Señales con precisión profesional</title>
+
+  <!-- SEO básico -->
+  <meta name="description" content="Señales de trading con análisis profesional, gestión de riesgo y transparencia. Unite a VBT Finanzas y operá con ventaja." />
+  <link rel="canonical" href="https://tudominio.com/" />
+  <meta name="theme-color" content="#081C3A" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="VBT Finanzas — Señales con precisión profesional" />
+  <meta property="og:description" content="Señales de trading de alta calidad, resultados consistentes y comunidad privada." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tudominio.com/" />
+  <meta property="og:image" content="https://tudominio.com/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fuente del sistema (rápida) + variables CSS -->
+  <style>
+    :root{
+      --bg:#F9FBFD;
+      --card:#FFFFFF;
+      --ink:#081C3A;        /* Primario (titulares) */
+      --muted:#596780;      /* Texto secundario */
+      --accent:#24B290;     /* CTAs */
+      --soft:#BFD7ED;       /* Detalles */
+      --ring:rgba(36,178,144,.35);
+      --radius:14px;
+
+      /* tipografía fluida */
+      --fs-h1:clamp(28px, 3.2vw, 44px);
+      --fs-h2:clamp(22px, 2.4vw, 30px);
+      --fs-h3:clamp(18px, 1.8vw, 22px);
+      --fs-body:clamp(14px, 1.1vw, 16px);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      color:var(--ink); background:var(--bg);
+      line-height:1.45;
+    }
+    a{color:var(--accent); text-decoration:none}
+    img{max-width:100%; display:block}
+
+    /* Header */
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:saturate(180%) blur(8px);
+      background:linear-gradient(0deg, rgba(249,251,253,.7), rgba(249,251,253,.7));
+      border-bottom:1px solid #E7EEF6;
+    }
+    .container{max-width:1120px; margin:auto; padding:0 20px}
+    .row{display:flex; align-items:center; justify-content:space-between; gap:14px}
+    .brand{display:flex; align-items:center; gap:10px; padding:14px 0}
+    .logo{width:34px; height:34px; border-radius:9px; background:var(--ink); display:grid; place-items:center}
+    .logo svg{width:18px; height:18px; color:var(--accent)}
+    .brand span{font-weight:700; letter-spacing:.2px}
+
+    .navlinks{display:flex; gap:22px; align-items:center}
+    .navlinks a{color:var(--ink); opacity:.9; font-size:14px}
+    .cta{background:var(--accent); color:#fff; padding:10px 16px; border-radius:10px; font-weight:600; display:inline-flex; align-items:center; gap:8px}
+    .cta:hover{filter:brightness(1.04)}
+    .menu-btn{display:none; border:1px solid #DDE7F1; background:#fff; padding:8px 10px; border-radius:10px}
+
+    /* Hero */
+    .hero{
+      position:relative; overflow:hidden;
+      padding:76px 0 42px;
+      background:
+        radial-gradient(1100px 500px at 90% -10%, #CFE9FF00 40%, #BFD7ED22 41%),
+        radial-gradient(1100px 500px at 110% 10%, #CFE9FF00 53%, #BFD7ED1A 54%),
+        var(--bg);
+    }
+    .hero-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center}
+    .hero h1{font-size:var(--fs-h1); margin:6px 0 12px}
+    .hero p{color:var(--muted); font-size:var(--fs-body); margin:0 0 18px}
+    .badges{display:flex; gap:14px; flex-wrap:wrap; margin-top:8px}
+    .badge{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:#fff; border:1px solid #E7EEF6; color:var(--muted); font-size:12px}
+    .hero-card{
+      background:#0A2447; color:#fff; border-radius:var(--radius);
+      padding:20px; box-shadow:0 20px 40px rgba(10,36,71,.25);
+      position:relative; isolation:isolate;
+      min-height:260px; display:grid; align-content:center; gap:10px;
+    }
+    .hero-card::after{
+      content:"";
+      position:absolute; inset:0;
+      background: radial-gradient(600px 260px at 120% 10%, rgba(36,178,144,.25), transparent 60%);
+      z-index:-1;
+    }
+    .tv-placeholder{
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.04));
+      border:1px dashed rgba(255,255,255,.25); border-radius:12px; padding:14px;
+      font-size:13px; color:#d6e8ff;
+    }
+
+    /* Sections */
+    section{padding:64px 0}
+    h2{font-size:var(--fs-h2); margin:0 0 6px}
+    .lead{color:var(--muted); margin:0 0 26px}
+    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .grid-2{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+    .card{background:var(--card); border:1px solid #E7EEF6; border-radius:var(--radius); padding:18px}
+    .icon{width:38px; height:38px; border-radius:10px; display:grid; place-items:center; background:var(--soft)}
+    .icon svg{width:20px; height:20px; color:var(--accent)}
+
+    /* Métricas */
+    .metrics{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
+    .metric{background:#fff; border:1px solid #E7EEF6; border-radius:14px; padding:16px}
+    .metric b{font-size:22px}
+    .metric span{color:var(--muted); font-size:12px}
+
+    /* Precios */
+    .pricing-toggle{display:flex; align-items:center; gap:12px; margin:10px 0 24px}
+    .switch{position:relative; width:58px; height:30px}
+    .switch input{appearance:none; width:100%; height:100%; background:#E6F4EF; border-radius:999px; outline:none; cursor:pointer; position:relative}
+    .switch input::after{content:""; position:absolute; top:4px; left:4px; width:22px; height:22px; background:#fff; border-radius:999px; box-shadow:0 2px 6px rgba(0,0,0,.15); transition:.25s}
+    .switch input:checked::after{left:32px; background:#fff}
+    .price-cards{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+    .price{background:#fff; border:1px solid #E7EEF6; border-radius:16px; padding:18px; display:grid; gap:12px}
+    .price h3{margin:2px 0}
+    .price .num{font-size:34px; font-weight:800}
+    .price ul{list-style:none; padding:0; margin:0; display:grid; gap:8px; color:var(--muted); font-size:14px}
+    .price .btn{background:var(--accent); color:#fff; padding:12px 14px; border-radius:12px; text-align:center; font-weight:700}
+    .price.pop{border-color:var(--accent); box-shadow:0 10px 30px var(--ring)}
+
+    /* Cómo funciona + Metodología */
+    .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+    .pill{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; background:#EAF8F4; color:#0a3c2f; font-weight:600; font-size:12px}
+
+    /* FAQ accesible con <details> */
+    details{border:1px solid #E7EEF6; background:#fff; border-radius:12px; padding:14px}
+    details + details{margin-top:10px}
+    summary{cursor:pointer; list-style:none; font-weight:700}
+    summary::-webkit-details-marker{display:none}
+
+    /* Footer */
+    footer{padding:50px 0; color:var(--muted)}
+    .legal{font-size:12px; line-height:1.35; margin-top:14px}
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{grid-template-columns:1fr}
+      .grid-3, .price-cards, .steps, .metrics{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .navlinks{display:none}
+      .menu-btn{display:inline-flex}
+      .nav.open .navlinks{display:flex; flex-direction:column; gap:14px; padding:10px 0 16px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" aria-label="Principal">
+    <div class="container">
+      <div class="row">
+        <a class="brand" href="#home" aria-label="VBT Finanzas - Inicio">
+          <span class="logo" aria-hidden="true">
+            <!-- Mini logo: V con check -->
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9.5 17.5c-.4 0-.8-.2-1-.5L3.8 11a1.25 1.25 0 1 1 2-1.5l3.6 4.7 8-8a1.25 1.25 0 0 1 1.8 1.7l-9 9a1.3 1.3 0 0 1-.9.4Z"/>
+            </svg>
+          </span>
+          <span>VBT Finanzas</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+        <div class="navlinks" id="navlinks">
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#rendimiento">Rendimiento</a>
+          <a href="#precios">Precios</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacto">Contacto</a>
+          <a class="cta" href="#precios">Unirme ahora</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">No es suerte, es estrategia</span>
+        <h1>Estrategias probadas, <br>resultados consistentes.</h1>
+        <p>Señales en tiempo real con gestión de riesgo y transparencia. Diseñado para traders que valoran la precisión profesional.</p>
+        <div class="badges">
+          <span class="badge">Análisis técnico + fundamental</span>
+          <span class="badge">Gestión del riesgo</span>
+          <span class="badge">Comunidad privada</span>
+        </div>
+        <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap">
+          <a class="cta" href="#precios">Probar ahora</a>
+          <a href="#metodologia" class="badge" style="border-style:solid;">Ver metodología</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Vista previa del panel">
+        <strong style="font-size:18px">Panel de Señales</strong>
+        <div class="tv-placeholder">
+          <!-- TradingView: reemplaza por tu widget oficial -->
+          <!-- EJEMPLO: descomenta estas 2 líneas y ajusta el símbolo/tema
+          <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+          <div id="tvchart" style="height:220px"></div>
+          <script>new TradingView.widget({container_id:"tvchart", symbol:"BINANCE:BTCUSDT", autosize:true, theme:"light"});</script>
+          -->
+          Gráfico de ejemplo. Integra aquí tu widget de TradingView (BTCUSDT, ETH, etc).
+        </div>
+        <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap">
+          <span class="badge">TP / SL claros</span>
+          <span class="badge">Alertas automáticas</span>
+          <span class="badge">Gestión por R</span>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- ===== MÉTRICAS ===== -->
+  <section aria-labelledby="rendimiento">
+    <div class="container">
+      <h2 id="rendimiento">Rendimiento & transparencia</h2>
+      <p class="lead">Publicamos métricas y contexto para que tomes decisiones informadas.</p>
+      <div class="metrics">
+        <div class="metric"><b id="mWin">67%</b><br><span>Win rate</span></div>
+        <div class="metric"><b id="mR">1.9R</b><br><span>R/R promedio</span></div>
+        <div class="metric"><b id="mDD">-7.8%</b><br><span>Max drawdown</span></div>
+        <div class="metric"><b id="mOps">1–3</b><br><span>Operaciones/día</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CÓMO FUNCIONA ===== -->
+  <section id="como-funciona" aria-labelledby="comoTitle">
+    <div class="container">
+      <h2 id="comoTitle">Cómo funciona</h2>
+      <p class="lead">Un flujo sencillo en 3 pasos para operar con confianza.</p>
+      <div class="steps">
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h18v2H3zM3 19h18v2H3zM3 7h11v10H3zM16 7h5v4h-5zM16 13h5v4h-5z"/></svg>
+          </div>
+          <h3>1) Suscribite</h3>
+          <p>Elegí tu plan (mensual, trimestral o VIP) y completá el checkout.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 2v20M2 11h20"/></svg>
+          </div>
+          <h3>2) Acceso privado</h3>
+          <p>Recibís acceso a <b>Telegram/Discord</b> donde llegan las señales en tiempo real.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m9 16 10-10 1.5 1.5L9 19 3.5 13.5 5 12z"/></svg>
+          </div>
+          <h3>3) Ejecutá con gestión</h3>
+          <p>Entrada, SL/TP y gestión por R definidos. Resúmenes diarios/semana.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== METODOLOGÍA ===== -->
+  <section id="metodologia" aria-labelledby="metTitle">
+    <div class="container grid-2">
+      <div>
+        <h2 id="metTitle">Metodología</h2>
+        <p class="lead">Combinamos análisis técnico, contexto macro y gestión de riesgo por R.</p>
+        <div class="card">
+          <ul style="margin:0; padding-left:18px; color:var(--muted)">
+            <li>Setups con probabilidad estadística definida (breakouts, pullbacks, S/R).</li>
+            <li>Riesgo fijo por operación, ajuste dinámico de SL y cierres parciales.</li>
+            <li>Sesiones y horarios estables, revisión y <i>post-trade</i> pública.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Formato de señal</h3>
+        <code style="display:block; background:#0A2447; color:#E6FFFA; padding:14px; border-radius:10px; font-size:13px">
+          Ticker: BTCUSDT<br/>
+          Dirección: Long<br/>
+          Entrada: 62,450<br/>
+          SL: 61,720 · TP1: 62,980 · TP2: 63,800<br/>
+          Gestión: mover a BE al tocar TP1<br/>
+          Enlace: tradingview.com/idea/xxxxx
+        </code>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRECIOS ===== -->
+  <section id="precios" aria-labelledby="preciosTitle">
+    <div class="container">
+      <h2 id="preciosTitle">Planes & precios</h2>
+      <p class="lead">Elegí el plan que mejor se adapte a tu operativa. Cancelás cuando quieras.</p>
+
+      <div class="pricing-toggle" role="group" aria-label="Alternar ciclo de facturación">
+        <span>Mensual</span>
+        <label class="switch">
+          <input id="billingToggle" type="checkbox" aria-label="Alternar a Trimestral">
+        </label>
+        <span>Trimestral</span>
+      </div>
+
+      <div class="price-cards" id="priceCards">
+        <article class="price" data-plan="basic">
+          <h3>Básico</h3>
+          <div class="num" data-monthly="USD 29" data-quarterly="USD 79">USD 29</div>
+          <ul>
+            <li>Señales spot/CFD principales</li>
+            <li>1–2 señales/día</li>
+            <li>Soporte por email</li>
+          </ul>
+          <a href="#" class="btn" onclick="checkout('basic')">Suscribirme</a>
+        </article>
+
+        <article class="price pop" data-plan="pro">
+          <h3>Pro</h3>
+          <div class="num" data-monthly="USD 49" data-quarterly="USD 129">USD 49</div>
+          <ul>
+            <li>Incluye futuros y swing</li>
+            <li>2–3 señales/día</li>
+            <li>Canal privado + resúmenes</li>
+          </ul>
+          <a href="#" class="btn" onclick="checkout('pro')">Suscribirme</a>
+        </article>
+
+        <article class="price" data-plan="vip">
+          <h3>VIP</h3>
+          <div class="num" data-monthly="USD 89" data-quarterly="USD 239">USD 89</div>
+          <ul>
+            <li>Todo Pro + coaching mensual</li>
+            <li>Desk prioritario</li>
+            <li>Sesiones 1:1 (agenda)</li>
+          </ul>
+          <a href="#" class="btn" onclick="checkout('vip')">Suscribirme</a>
+        </article>
+      </div>
+
+      <p style="color:var(--muted); font-size:12px; margin-top:10px">¿Pagos en ARS? Podés habilitar <b>Mercado Pago</b> sólo para Argentina y <b>Lemon Squeezy</b> para internacional.</p>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <h2 id="faqTitle">Preguntas frecuentes</h2>
+      <div class="grid-2">
+        <div>
+          <details>
+            <summary>¿Cómo recibo las señales?</summary>
+            <p>Accedés a un canal de <b>Telegram/Discord</b> de solo lectura para señales y otro para comunidad y educación.</p>
+          </details>
+          <details>
+            <summary>¿Puedo cancelar cuando quiera?</summary>
+            <p>Sí, tu suscripción es flexible. Si usás Lemon Squeezy/Paddle, ellos gestionan impuestos y facturación.</p>
+          </details>
+        </div>
+        <div>
+          <details>
+            <summary>¿Publican resultados?</summary>
+            <p>Sí, win rate, R promedio y drawdown con contexto. La transparencia es parte del servicio.</p>
+          </details>
+          <details>
+            <summary>¿Es asesoramiento financiero?</summary>
+            <p>No. Es <b>información educativa</b>. Operar conlleva riesgos y podés perder capital.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO / CTA ===== -->
+  <section id="contacto" aria-labelledby="contactTitle">
+    <div class="container grid-2">
+      <div>
+        <h2 id="contactTitle">Contacto & soporte</h2>
+        <p class="lead">¿Dudas antes de entrar? Escribinos y te respondemos hoy.</p>
+        <div class="card">
+          <form id="contactForm" onsubmit="return contactSubmit(event)" novalidate>
+            <label>Nombre<br><input name="name" required placeholder="Tu nombre" style="width:100%; padding:10px; border:1px solid #E7EEF6; border-radius:10px"></label><br><br>
+            <label>Email<br><input type="email" name="email" required placeholder="tu@email.com" style="width:100%; padding:10px; border:1px solid #E7EEF6; border-radius:10px"></label><br><br>
+            <label>Mensaje<br><textarea name="msg" rows="4" required placeholder="Contanos en qué plan estás pensando…" style="width:100%; padding:10px; border:1px solid #E7EEF6; border-radius:10px"></textarea></label><br><br>
+            <button class="cta" type="submit">Enviar</button>
+            <p id="contactMsg" style="color:var(--muted); font-size:13px; margin-top:8px"></p>
+          </form>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Acceso a la comunidad</h3>
+        <p>Una vez suscripto, te sumamos automáticamente al canal:</p>
+        <ul style="margin:0; padding-left:18px; color:var(--muted)">
+          <li>Telegram (señales) — solo admins publican</li>
+          <li>Discord (debate/educación) — roles por plan</li>
+        </ul>
+        <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+          <a class="badge" href="#" aria-label="Unirte a Telegram">Unirme a Telegram</a>
+          <a class="badge" href="#" aria-label="Unirte a Discord">Unirme a Discord</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="row" style="align-items:flex-start">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 17.5c-.4 0-.8-.2-1-.5L3.8 11a1.25 1.25 0 1 1 2-1.5l3.6 4.7 8-8a1.25 1.25 0 0 1 1.8 1.7l-9 9a1.3 1.3 0 0 1-.9.4Z"/></svg>
+          </span>
+          <span>VBT Finanzas</span>
+        </div>
+        <div style="color:var(--muted)">© <span id="y"></span> VBT Finanzas — Todos los derechos reservados.</div>
+      </div>
+      <p class="legal"><b>Descargo:</b> VBT Finanzas no ofrece asesoramiento financiero o de inversión. El trading implica riesgos y puede ocasionar pérdidas de capital. La información es educativa; cada usuario es responsable de sus decisiones.</p>
+    </div>
+  </footer>
+
+  <!-- ===== JSON-LD Schema ===== -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"VBT Finanzas",
+    "url":"https://tudominio.com/",
+    "logo":"https://tudominio.com/logo.png",
+    "sameAs":[]
+  }
+  </script>
+
+  <!-- ===== JS ===== -->
+  <script>
+    // Año en footer
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Menú móvil
+    const menuBtn = document.getElementById('menuBtn');
+    const nav = document.querySelector('.nav');
+    const links = document.getElementById('navlinks');
+    menuBtn?.addEventListener('click', ()=>{
+      nav.classList.toggle('open');
+    });
+
+    // Toggle de precios: Mensual <-> Trimestral
+    const billingToggle = document.getElementById('billingToggle');
+    const prices = [...document.querySelectorAll('.price .num')];
+    const priceCards = document.getElementById('priceCards');
+    function updatePrices(){
+      const quarterly = billingToggle.checked;
+      prices.forEach(el=>{
+        el.textContent = el.getAttribute(quarterly ? 'data-quarterly' : 'data-monthly');
+      });
+      // Pop card al centro si trimestral (truco visual)
+      priceCards.querySelectorAll('.price').forEach(p=>p.classList.remove('pop'));
+      const featured = priceCards.querySelector(quarterly ? '[data-plan="vip"]' : '[data-plan="pro"]');
+      featured.classList.add('pop');
+    }
+    billingToggle?.addEventListener('change', updatePrices);
+    updatePrices();
+
+    // Checkout: conectá tu proveedor preferido
+    // TODO: Reemplazá las URLs por tus enlaces reales de checkout.
+    const CHECKOUT = {
+      // Lemon Squeezy (global)
+      // basic:  "https://vbt.lemonsqueezy.com/checkout?product=XXXX",
+      // pro:    "https://vbt.lemonsqueezy.com/checkout?product=YYYY",
+      // vip:    "https://vbt.lemonsqueezy.com/checkout?product=ZZZZ",
+
+      // Mercado Pago (Argentina)
+      // basic:  "https://mpago.la/xxxx",
+      // pro:    "https://mpago.la/yyyy",
+      // vip:    "https://mpago.la/zzzz"
+    };
+    function checkout(plan){
+      const url = CHECKOUT[plan] || "#";
+      if(url==="#"){
+        alert("Configura tus enlaces de pago en el objeto CHECKOUT del script.");
+        return false;
+      }
+      window.open(url, "_blank");
+      return false;
+    }
+
+    // Formulario de contacto (demo sin backend)
+    function contactSubmit(e){
+      e.preventDefault();
+      const f = e.target;
+      if(!f.checkValidity()){
+        document.getElementById('contactMsg').textContent = "Completá los campos requeridos.";
+        return false;
+      }
+      // TIP: Integrá Formspree / Getform / tu API
+      document.getElementById('contactMsg').textContent = "¡Gracias! Te responderemos a la brevedad.";
+      f.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
